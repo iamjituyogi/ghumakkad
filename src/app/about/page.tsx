@@ -134,10 +134,10 @@ const AboutPage = () => {
                 Founded in 2019, Ghumakkad began with a simple yet powerful vision: to make travel accessible, comfortable, and enriching for everyone. What started as a small team of travel enthusiasts has grown into a trusted travel companion for thousands of travelers.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                Our journey has been marked by continuous innovation, unwavering commitment to quality, and deep understanding of what travelers truly need. From solo adventurers to family vacations, corporate retreats to luxury getaways, we've been there every step of the way.
+                Our journey has been marked by continuous innovation, unwavering commitment to quality, and deep understanding of what travelers truly need. From solo adventurers to family vacations, corporate retreats to luxury getaways, we&apos;ve been there every step of the way.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                Today, we're proud to serve travelers across 500+ destinations, with a network of verified partners and a team of dedicated professionals who share our passion for exceptional travel experiences.
+                Today, we&apos;re proud to serve travelers across 500+ destinations, with a network of verified partners and a team of dedicated professionals who share our passion for exceptional travel experiences.
               </p>
               
               <Button className="bg-gradient-to-r from-blue-600 to-green-600 hover:from-blue-700 hover:to-green-700 text-white px-8 py-3 text-lg font-semibold rounded-full transition-all duration-300 hover:scale-105">
@@ -224,7 +224,7 @@ const AboutPage = () => {
                 <Heart className="w-10 h-10 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Passion</h3>
-              <p className="text-gray-600">We're passionate about travel and committed to sharing that passion with every traveler we serve.</p>
+              <p className="text-gray-600">We&apos;re passionate about travel and committed to sharing that passion with every traveler we serve.</p>
             </div>
 
             <div className="text-center animate-fade-in-up animation-delay-300">

@@ -1,12 +1,11 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { MapPin, Star, Clock, Car, ArrowLeft, Users, Calendar, Phone, Mail, Globe, Shield, Heart, Check } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { MapPin, Star, Clock, Car, ArrowLeft, Users, Calendar, Phone, Mail, Globe, Heart, Check } from 'lucide-react';
 
-const AdventurePage = ({ params }: { params: { id: string } }) => {
+const AdventurePage = async ({ params }: { params: Promise<{ id: string }> }) => {
+  const { id } = await params;
+  
   const adventureData = {
     'city-palace': {
       id: 'city-palace',
@@ -199,42 +198,10 @@ const AdventurePage = ({ params }: { params: { id: string } }) => {
         "Bring water and comfortable shoes",
         "Perfect for family visits"
       ]
-    },
-    'saheliyon-ki-bari': {
-      id: 'saheliyon-ki-bari',
-      name: "Saheliyon Ki Bari",
-      location: "Lake Palace Road",
-      distance: "1 km",
-      duration: "1-2 hours",
-      rating: 4.4,
-      reviews: 345,
-      description: "A beautiful garden built for the royal ladies, featuring fountains, lotus pools, and marble pavilions. This peaceful garden offers a perfect escape from the city hustle.",
-      longDescription: "Saheliyon Ki Bari, meaning 'Garden of the Maidens', is a beautiful garden built by Maharana Sangram Singh II in the 18th century for the royal ladies. The garden features stunning fountains, lotus pools, marble pavilions, and beautiful flower beds. The garden was designed to provide a peaceful retreat for the royal ladies and their friends. The main attraction is the central fountain with 144 jets that create a spectacular water display. The garden also houses a small museum showcasing royal artifacts and photographs. The peaceful atmosphere and beautiful landscaping make it a perfect spot for relaxation and photography.",
-      price: "₹100",
-      category: "Garden",
-      highlights: ["Royal Gardens", "Fountains", "Marble Work", "Peaceful", "Historical", "Photography"],
-      images: [
-        "https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80",
-        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
-        "https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
-      ],
-      openingHours: "8:00 AM - 7:00 PM",
-      bestTime: "October to March",
-      contact: "+91 294 241 9021",
-      email: "info@saheliyonkibari.com",
-      website: "www.saheliyonkibari.com",
-      facilities: ["Gardens", "Fountains", "Museum", "Restrooms", "Photography", "Guided Tours"],
-      tips: [
-        "Visit early morning for best photos",
-        "Don't miss the central fountain",
-        "Explore the museum",
-        "Bring water and comfortable shoes",
-        "Perfect for family visits"
-      ]
     }
   };
 
-  const adventure = adventureData[params.id as keyof typeof adventureData];
+  const adventure = adventureData[id as keyof typeof adventureData];
 
   if (!adventure) {
     return (

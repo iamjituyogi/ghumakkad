@@ -131,7 +131,7 @@ const Testimonials = () => {
 
               {/* Review Text */}
               <blockquote className="text-2xl md:text-3xl text-gray-800 text-center leading-relaxed mb-8 font-medium">
-                "{currentTestimonial.review}"
+                &ldquo;{currentTestimonial.review}&rdquo;
               </blockquote>
 
               {/* Highlight */}
